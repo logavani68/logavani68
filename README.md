@@ -1,4 +1,4 @@
-![Header](https://capsule-render.vercel.app/api?type=soft&color=0:0F2027,50:203A43,100:2C5364&height=180&text=Logavani&fontColor=00E5FF&fontSize=55&desc=Turning+Data+into+Insights&descAlignY=75&fontAlignY=45)
+![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&pause=1000&color=00E5FF&center=true&vCenter=true&width=800&height=80&lines=Hi,+I'm+Logavani;Aspiring+Data+Analyst;Python+|+SQL+|+Power+BI)
 # Hi 👋, I'm Logavani
 
 ### Aspiring Data Analyst | B.Sc Computer Science (AI & Data Science)
