@@ -47,6 +47,6 @@ I'm a final-year student who enjoys working with data and turning it into clear 
 ## 🔥 GitHub Streak
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=logavani68&theme=radical)
-## 💻 Most Used Languages
 
-![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=logavani68&layout=compact&theme=radical)
+
+
