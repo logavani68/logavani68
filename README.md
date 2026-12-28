@@ -1,4 +1,7 @@
 ![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&pause=1000&color=00E5FF&center=true&vCenter=true&width=800&height=80&lines=Hi,+I'm+Logavani;Aspiring+Data+Analyst;Python+|+SQL+|+Power+BI)
+
+
+
 ### Aspiring Data Analyst | B.Sc Computer Science (AI & Data Science)
 
 I'm a final-year student who enjoys working with data and turning it into clear insights. I'm looking for fresher opportunities as a Data Analyst.
