@@ -1,4 +1,4 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:1A1B27,100:3776AB&height=180&section=header&text=Logavani&fontColor=FFFFFF&fontSize=50)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:00008B,100:1E4FBF&height=180&section=header&text=Logavani&fontColor=FFFFFF&fontSize=50)
 # Hi 👋, I'm Logavani
 
 ### Aspiring Data Analyst | B.Sc Computer Science (AI & Data Science)
